@@ -2,12 +2,12 @@
 <p align="center"><i>phd scholar · coder · hobbyist writer</i></p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=900&color=C49BF0&center=true&vCenter=true&width=520&lines=Teaching+neural+networks+some+physics;Building+the+tools+I+wish+existed;Putting+pixel+cats+in+your+browser;Writing+essays+and+poems+as+Psypherion" alt="Teaching neural networks some physics · Building the tools I wish existed">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=900&color=C49BF0&center=true&vCenter=true&width=520&lines=Teaching+neural+networks+some+physics;Building+the+tools+I+wish+existed;Putting+pixel+cats+in+your+browser;Writing+blogs%2C+commentary+and+essays+as+Psypherion" alt="Teaching neural networks some physics · Building the tools I wish existed">
 </p>
 
 - 🔬 PhD scholar at **NIT Durgapur**, working where geometry, information theory and physics-informed neural networks meet
 - 🛠️ In my spare hours I build free, open-source tools, then give them away
-- ✍️ I write essays and poetry on [Medium](https://psypherion.medium.com) as **Psypherion**
+- ✍️ As **Psypherion**, I post blogs and commentary on [Medium](https://psypherion.medium.com) and keep my [essays](https://psypherion.github.io/#blog) and [poems](https://psypherion.github.io/#poetry) on [my website](https://psypherion.github.io/)
 - 🎸 Also: music, fusion cooking, and starting more side projects than is wise
 
 ### ✨ Things I've built
@@ -31,12 +31,16 @@
 
 ### 📈 Activity
 
-![Sayan's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=psypherion&theme=dracula&hide_border=true)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/psypherion/psypherion/output/snake-dark.svg">
+  <img alt="My contributions, eaten by a snake" src="https://raw.githubusercontent.com/psypherion/psypherion/output/snake.svg">
+</picture>
 
 ### 🤝 Find me
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-psypherion.github.io-C49BF0?style=flat-square)](https://psypherion.github.io/)
-[![Medium](https://img.shields.io/badge/Medium-Psypherion-000000?style=flat-square&logo=medium&logoColor=white)](https://psypherion.medium.com)
+[![Essays](https://img.shields.io/badge/Essays_%26_poems-on_my_site-7a4fc4?style=flat-square)](https://psypherion.github.io/#blog)
+[![Medium](https://img.shields.io/badge/Medium-blogs_%26_commentary-000000?style=flat-square&logo=medium&logoColor=white)](https://psypherion.medium.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sayan_Sarkar-0A66C2?style=flat-square)](https://www.linkedin.com/in/sayan-sarkar-3817a4218/)
 [![Buy me a coffee](https://img.shields.io/badge/☕_Buy_me_a_coffee-UPI_or_Sponsors-a77ee8?style=flat-square)](https://psypherion.github.io/threadline/donate.html)
 
