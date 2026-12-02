@@ -6,7 +6,7 @@
 </p>
 
 - 🔬 PhD scholar at **NIT Durgapur**, working where geometry, information theory and physics-informed neural networks meet
-- 🛠️ In my spare hours I build free, open-source tools, then give them away
+- 🛠️ In my spare hours I build free, open-source tools
 - ✍️ As **Psypherion**, I post blogs and commentary on [Medium](https://psypherion.medium.com) and keep my [essays](https://psypherion.github.io/#blog) and [poems](https://psypherion.github.io/#poetry) on [my website](https://psypherion.github.io/)
 - 🎸 Also: music, fusion cooking, and starting more side projects than is wise
 
@@ -19,6 +19,8 @@
 | ⚡ | **[toolB](https://github.com/ahamlabs/toolB)** | A middleware engine that lets Python web apps sidestep the GIL, with a native core feeding parallel Python workers over shared memory |
 | 📻 | **[The Last Frequency](https://psypherion.github.io/The-Last-Frequency/)** | A first-person horror game you play in the browser, even offline. A station under the Antarctic ice hears a signal from the future |
 | 📥 | **[aioredgif](https://github.com/psypherion/aioredgif)** | An async FastAPI server, web app and CLI for archiving RedGIFs creators and tags, with resumable downloads and metadata exports |
+
+and more...
 
 ### 🧰 Usually reaching for
 
