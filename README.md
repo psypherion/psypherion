@@ -6,7 +6,7 @@
 </p>
 
 - 🔬 PhD scholar at **NIT Durgapur**, working where geometry, information theory and physics-informed neural networks meet
-- 🛠️ In my spare hours I build free, open-source tools
+- 🛠️ In my spare hours I build free, open-source tools, then give them away
 - ✍️ As **Psypherion**, I post blogs and commentary on [Medium](https://psypherion.medium.com) and keep my [essays](https://psypherion.github.io/#blog) and [poems](https://psypherion.github.io/#poetry) on [my website](https://psypherion.github.io/)
 - 🎸 Also: music, fusion cooking, and starting more side projects than is wise
 
@@ -20,16 +20,13 @@
 | 📻 | **[The Last Frequency](https://psypherion.github.io/The-Last-Frequency/)** | A first-person horror game you play in the browser, even offline. A station under the Antarctic ice hears a signal from the future |
 | 📥 | **[aioredgif](https://github.com/psypherion/aioredgif)** | An async FastAPI server, web app and CLI for archiving RedGIFs creators and tags, with resumable downloads and metadata exports |
 
-and more...
-
 ### 🧰 Usually reaching for
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust_(learning)-000000?style=flat-square&logo=rust&logoColor=white)
+**Languages** &nbsp;![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![Zig](https://img.shields.io/badge/Zig-F7A41D?style=flat-square&logo=zig&logoColor=black) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+**Web** &nbsp;![Starlette](https://img.shields.io/badge/Starlette-2C2C2C?style=flat-square&logo=starlette&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+
+**ML** &nbsp;![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![JAX](https://img.shields.io/badge/JAX-A8B9CC?style=flat-square&logo=google&logoColor=black)
 
 ### 📈 Activity
 
